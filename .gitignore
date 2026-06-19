@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment files
+.env
+*.env
+
+# Docker / local data
+prometheus-data/
+grafana-data/
+loki-data/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Security reports
+security-reports/*.json
+security-reports/*.txt
+security-reports/*.sarif
+
+# Keep folder structure
+!security-reports/.gitkeep

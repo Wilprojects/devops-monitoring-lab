@@ -1,0 +1,67 @@
+global:
+  resolve_timeout: 5m
+
+# Plantillas de notificaciones (opcional)
+templates:
+  - '/etc/alertmanager/*.tmpl'
+
+# Configuración de enrutamiento
+route:
+  # Receptor por defecto
+  receiver: 'default-receiver'
+  
+  # Agrupar alertas por estas labels
+  group_by: ['alertname', 'cluster', 'instance']
+  
+  # Esperar 10s antes de enviar primera notificación (por si se resuelve rápido)
+  group_wait: 10s
+  
+  # Esperar 10s antes de enviar alertas adicionales del mismo grupo
+  group_interval: 10s
+  
+  # Re-enviar notificación si alerta sigue activa después de 3h
+  repeat_interval: 3h
+
+  # Rutas específicas
+  routes:
+    # Alertas críticas: enviar inmediatamente
+    - match:
+        severity: critical
+      receiver: 'critical-receiver'
+      group_wait: 5s
+      repeat_interval: 30m
+
+    # Alertas de warning: agrupar más tiempo
+    - match:
+        severity: warning
+      receiver: 'warning-receiver'
+      group_wait: 30s
+      repeat_interval: 2h
+
+# Definición de receptores
+receivers:
+  # Receptor default (solo logs)
+  - name: 'default-receiver'
+    # No hace nada, solo loguea
+
+  # Receptor para alertas críticas
+  - name: 'critical-receiver'
+    # Webhook (ejemplo: integración con Slack, PagerDuty, etc.)
+    webhook_configs:
+      - url: 'http://example.com/webhook/critical'
+        send_resolved: true
+
+  # Receptor para warnings
+  - name: 'warning-receiver'
+    webhook_configs:
+      - url: 'http://example.com/webhook/warning'
+        send_resolved: true
+
+# Inhibición de alertas (evitar spam)
+inhibit_rules:
+  # Si hay alerta crítica de CPU, no enviar warning de CPU
+  - source_match:
+      severity: 'critical'
+    target_match:
+      severity: 'warning'
+    equal: ['alertname', 'instance']

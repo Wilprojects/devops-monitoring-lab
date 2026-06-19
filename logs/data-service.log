@@ -1,0 +1,228 @@
+{"timestamp": "2026-06-19T03:08:07.505543+00:00", "level": "INFO", "service": "data-service", "request_id": "d3eae716-fa08-4259-93be-21beaf8d6ea8", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:07.505904+00:00", "level": "INFO", "service": "data-service", "request_id": "d3eae716-fa08-4259-93be-21beaf8d6ea8", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:07.794269+00:00", "level": "INFO", "service": "data-service", "request_id": "d3eae716-fa08-4259-93be-21beaf8d6ea8", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:07.794701+00:00", "level": "INFO", "service": "data-service", "request_id": "d3eae716-fa08-4259-93be-21beaf8d6ea8", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:08:10.515218+00:00", "level": "INFO", "service": "data-service", "request_id": "8473b08c-c8b8-44bc-9272-39f8845d1031", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:10.515647+00:00", "level": "INFO", "service": "data-service", "request_id": "8473b08c-c8b8-44bc-9272-39f8845d1031", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:10.726239+00:00", "level": "INFO", "service": "data-service", "request_id": "8473b08c-c8b8-44bc-9272-39f8845d1031", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:10.726514+00:00", "level": "INFO", "service": "data-service", "request_id": "8473b08c-c8b8-44bc-9272-39f8845d1031", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:08:13.291110+00:00", "level": "INFO", "service": "data-service", "request_id": "bf9224b9-a2d9-4e85-abfd-5e2ff869a641", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:13.291417+00:00", "level": "INFO", "service": "data-service", "request_id": "bf9224b9-a2d9-4e85-abfd-5e2ff869a641", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:13.779323+00:00", "level": "INFO", "service": "data-service", "request_id": "bf9224b9-a2d9-4e85-abfd-5e2ff869a641", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:13.779681+00:00", "level": "INFO", "service": "data-service", "request_id": "bf9224b9-a2d9-4e85-abfd-5e2ff869a641", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:08:16.347134+00:00", "level": "INFO", "service": "data-service", "request_id": "9dd90c58-aa52-4732-9def-fb8d82b8413d", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:16.347721+00:00", "level": "INFO", "service": "data-service", "request_id": "9dd90c58-aa52-4732-9def-fb8d82b8413d", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:16.751012+00:00", "level": "INFO", "service": "data-service", "request_id": "9dd90c58-aa52-4732-9def-fb8d82b8413d", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:16.751719+00:00", "level": "INFO", "service": "data-service", "request_id": "9dd90c58-aa52-4732-9def-fb8d82b8413d", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:08:19.312617+00:00", "level": "INFO", "service": "data-service", "request_id": "5b95a4f2-ec90-4336-9283-62b1df4c0134", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:19.312990+00:00", "level": "INFO", "service": "data-service", "request_id": "5b95a4f2-ec90-4336-9283-62b1df4c0134", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:19.783576+00:00", "level": "INFO", "service": "data-service", "request_id": "5b95a4f2-ec90-4336-9283-62b1df4c0134", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:19.784003+00:00", "level": "INFO", "service": "data-service", "request_id": "5b95a4f2-ec90-4336-9283-62b1df4c0134", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:08:22.349741+00:00", "level": "INFO", "service": "data-service", "request_id": "a1d91145-b4db-4ccb-bd5d-e8d442d8038c", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:22.350108+00:00", "level": "INFO", "service": "data-service", "request_id": "a1d91145-b4db-4ccb-bd5d-e8d442d8038c", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:22.676083+00:00", "level": "INFO", "service": "data-service", "request_id": "a1d91145-b4db-4ccb-bd5d-e8d442d8038c", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:22.676423+00:00", "level": "INFO", "service": "data-service", "request_id": "a1d91145-b4db-4ccb-bd5d-e8d442d8038c", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:08:25.230610+00:00", "level": "INFO", "service": "data-service", "request_id": "f0708f7a-448b-4d6c-b816-aeda07c4f5a8", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:25.230819+00:00", "level": "INFO", "service": "data-service", "request_id": "f0708f7a-448b-4d6c-b816-aeda07c4f5a8", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:25.391348+00:00", "level": "INFO", "service": "data-service", "request_id": "f0708f7a-448b-4d6c-b816-aeda07c4f5a8", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:25.391723+00:00", "level": "INFO", "service": "data-service", "request_id": "f0708f7a-448b-4d6c-b816-aeda07c4f5a8", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:08:27.938948+00:00", "level": "INFO", "service": "data-service", "request_id": "05e90d26-615a-44a7-8705-e94bd51b89c8", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:27.939141+00:00", "level": "INFO", "service": "data-service", "request_id": "05e90d26-615a-44a7-8705-e94bd51b89c8", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:28.064107+00:00", "level": "INFO", "service": "data-service", "request_id": "05e90d26-615a-44a7-8705-e94bd51b89c8", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:28.064312+00:00", "level": "INFO", "service": "data-service", "request_id": "05e90d26-615a-44a7-8705-e94bd51b89c8", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:08:30.614501+00:00", "level": "INFO", "service": "data-service", "request_id": "84860c66-cb83-4422-a60a-edda8830bd27", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:30.614754+00:00", "level": "INFO", "service": "data-service", "request_id": "84860c66-cb83-4422-a60a-edda8830bd27", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:30.727376+00:00", "level": "INFO", "service": "data-service", "request_id": "84860c66-cb83-4422-a60a-edda8830bd27", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:30.727704+00:00", "level": "INFO", "service": "data-service", "request_id": "84860c66-cb83-4422-a60a-edda8830bd27", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:08:33.289566+00:00", "level": "INFO", "service": "data-service", "request_id": "a40e5194-f902-417a-b594-d4edc7e3cacf", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:08:33.289908+00:00", "level": "INFO", "service": "data-service", "request_id": "a40e5194-f902-417a-b594-d4edc7e3cacf", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:08:33.604710+00:00", "level": "INFO", "service": "data-service", "request_id": "a40e5194-f902-417a-b594-d4edc7e3cacf", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:08:33.604918+00:00", "level": "INFO", "service": "data-service", "request_id": "a40e5194-f902-417a-b594-d4edc7e3cacf", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:27:26.352849+00:00", "level": "INFO", "service": "data-service", "request_id": "321c4e91-722e-4b26-93fc-4c9e7570106c", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:27:26.353059+00:00", "level": "INFO", "service": "data-service", "request_id": "321c4e91-722e-4b26-93fc-4c9e7570106c", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:27:26.511530+00:00", "level": "INFO", "service": "data-service", "request_id": "321c4e91-722e-4b26-93fc-4c9e7570106c", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:27:26.511898+00:00", "level": "INFO", "service": "data-service", "request_id": "321c4e91-722e-4b26-93fc-4c9e7570106c", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T03:27:28.666862+00:00", "level": "INFO", "service": "data-service", "request_id": "793bb649-5f51-43ce-81a5-9fa7df8ba968", "message": "Data request received"}
+{"timestamp": "2026-06-19T03:27:28.667270+00:00", "level": "INFO", "service": "data-service", "request_id": "793bb649-5f51-43ce-81a5-9fa7df8ba968", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T03:27:29.056670+00:00", "level": "INFO", "service": "data-service", "request_id": "793bb649-5f51-43ce-81a5-9fa7df8ba968", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T03:27:29.057295+00:00", "level": "INFO", "service": "data-service", "request_id": "793bb649-5f51-43ce-81a5-9fa7df8ba968", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:07.825595+00:00", "level": "INFO", "service": "data-service", "request_id": "7b63cfd1-e3d1-43a9-bc7f-ab4914f0c0c1", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:07.825956+00:00", "level": "INFO", "service": "data-service", "request_id": "7b63cfd1-e3d1-43a9-bc7f-ab4914f0c0c1", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:07.992030+00:00", "level": "INFO", "service": "data-service", "request_id": "7b63cfd1-e3d1-43a9-bc7f-ab4914f0c0c1", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:07.992342+00:00", "level": "INFO", "service": "data-service", "request_id": "7b63cfd1-e3d1-43a9-bc7f-ab4914f0c0c1", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:10.574802+00:00", "level": "INFO", "service": "data-service", "request_id": "9e8ec233-9106-4e73-8fcb-0d2050be2e65", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:10.575064+00:00", "level": "INFO", "service": "data-service", "request_id": "9e8ec233-9106-4e73-8fcb-0d2050be2e65", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:10.706252+00:00", "level": "INFO", "service": "data-service", "request_id": "9e8ec233-9106-4e73-8fcb-0d2050be2e65", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:10.706589+00:00", "level": "INFO", "service": "data-service", "request_id": "9e8ec233-9106-4e73-8fcb-0d2050be2e65", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:13.264278+00:00", "level": "INFO", "service": "data-service", "request_id": "4091afa7-b069-4e68-9196-31f449622bc6", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:13.264797+00:00", "level": "INFO", "service": "data-service", "request_id": "4091afa7-b069-4e68-9196-31f449622bc6", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:13.469664+00:00", "level": "INFO", "service": "data-service", "request_id": "4091afa7-b069-4e68-9196-31f449622bc6", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:13.470121+00:00", "level": "INFO", "service": "data-service", "request_id": "4091afa7-b069-4e68-9196-31f449622bc6", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:16.051563+00:00", "level": "INFO", "service": "data-service", "request_id": "abb3d8fe-5452-4927-8d97-be46a2c98c86", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:16.051794+00:00", "level": "INFO", "service": "data-service", "request_id": "abb3d8fe-5452-4927-8d97-be46a2c98c86", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:16.474562+00:00", "level": "INFO", "service": "data-service", "request_id": "abb3d8fe-5452-4927-8d97-be46a2c98c86", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:16.474977+00:00", "level": "INFO", "service": "data-service", "request_id": "abb3d8fe-5452-4927-8d97-be46a2c98c86", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:19.036137+00:00", "level": "INFO", "service": "data-service", "request_id": "52f48477-d1a6-483f-b5a1-16586d692f02", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:19.036512+00:00", "level": "INFO", "service": "data-service", "request_id": "52f48477-d1a6-483f-b5a1-16586d692f02", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:19.213486+00:00", "level": "INFO", "service": "data-service", "request_id": "52f48477-d1a6-483f-b5a1-16586d692f02", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:19.213781+00:00", "level": "INFO", "service": "data-service", "request_id": "52f48477-d1a6-483f-b5a1-16586d692f02", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:25.217223+00:00", "level": "INFO", "service": "data-service", "request_id": "cbbb81b8-a967-49ce-abc3-a85446d1ca8c", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:25.217489+00:00", "level": "INFO", "service": "data-service", "request_id": "cbbb81b8-a967-49ce-abc3-a85446d1ca8c", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:25.655902+00:00", "level": "INFO", "service": "data-service", "request_id": "cbbb81b8-a967-49ce-abc3-a85446d1ca8c", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:25.656294+00:00", "level": "INFO", "service": "data-service", "request_id": "cbbb81b8-a967-49ce-abc3-a85446d1ca8c", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:28.243924+00:00", "level": "INFO", "service": "data-service", "request_id": "28538b71-65a4-4726-a789-394d50aa1c5c", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:28.244132+00:00", "level": "INFO", "service": "data-service", "request_id": "28538b71-65a4-4726-a789-394d50aa1c5c", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:28.537204+00:00", "level": "INFO", "service": "data-service", "request_id": "28538b71-65a4-4726-a789-394d50aa1c5c", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:28.537852+00:00", "level": "INFO", "service": "data-service", "request_id": "28538b71-65a4-4726-a789-394d50aa1c5c", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:31.210703+00:00", "level": "INFO", "service": "data-service", "request_id": "a808f4e4-ef28-47ec-9051-11fcd01370d9", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:31.210940+00:00", "level": "INFO", "service": "data-service", "request_id": "a808f4e4-ef28-47ec-9051-11fcd01370d9", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:31.428659+00:00", "level": "INFO", "service": "data-service", "request_id": "a808f4e4-ef28-47ec-9051-11fcd01370d9", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:31.429065+00:00", "level": "INFO", "service": "data-service", "request_id": "a808f4e4-ef28-47ec-9051-11fcd01370d9", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:33.985588+00:00", "level": "INFO", "service": "data-service", "request_id": "16954c89-9c5f-47fd-9c21-9e7576a57d93", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:33.985889+00:00", "level": "INFO", "service": "data-service", "request_id": "16954c89-9c5f-47fd-9c21-9e7576a57d93", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:34.395939+00:00", "level": "INFO", "service": "data-service", "request_id": "16954c89-9c5f-47fd-9c21-9e7576a57d93", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:34.396376+00:00", "level": "INFO", "service": "data-service", "request_id": "16954c89-9c5f-47fd-9c21-9e7576a57d93", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:36.942780+00:00", "level": "INFO", "service": "data-service", "request_id": "61ff31b5-f463-4088-a0d4-d03c4c04c8ef", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:36.943048+00:00", "level": "INFO", "service": "data-service", "request_id": "61ff31b5-f463-4088-a0d4-d03c4c04c8ef", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:37.318131+00:00", "level": "INFO", "service": "data-service", "request_id": "61ff31b5-f463-4088-a0d4-d03c4c04c8ef", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:37.319196+00:00", "level": "INFO", "service": "data-service", "request_id": "61ff31b5-f463-4088-a0d4-d03c4c04c8ef", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:39.874100+00:00", "level": "INFO", "service": "data-service", "request_id": "ab7a0753-879a-4b62-bae8-45804c4a0335", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:39.874414+00:00", "level": "INFO", "service": "data-service", "request_id": "ab7a0753-879a-4b62-bae8-45804c4a0335", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:40.237512+00:00", "level": "INFO", "service": "data-service", "request_id": "ab7a0753-879a-4b62-bae8-45804c4a0335", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:40.237762+00:00", "level": "INFO", "service": "data-service", "request_id": "ab7a0753-879a-4b62-bae8-45804c4a0335", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:42.796226+00:00", "level": "INFO", "service": "data-service", "request_id": "d46d6078-edd3-4aa5-b482-4ce7f7253036", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:42.796559+00:00", "level": "INFO", "service": "data-service", "request_id": "d46d6078-edd3-4aa5-b482-4ce7f7253036", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:43.156206+00:00", "level": "INFO", "service": "data-service", "request_id": "d46d6078-edd3-4aa5-b482-4ce7f7253036", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:43.156437+00:00", "level": "INFO", "service": "data-service", "request_id": "d46d6078-edd3-4aa5-b482-4ce7f7253036", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:45.712738+00:00", "level": "INFO", "service": "data-service", "request_id": "c29e29f0-1da4-4425-bb40-dbc7d773adc1", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:45.713695+00:00", "level": "INFO", "service": "data-service", "request_id": "c29e29f0-1da4-4425-bb40-dbc7d773adc1", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:46.003774+00:00", "level": "INFO", "service": "data-service", "request_id": "c29e29f0-1da4-4425-bb40-dbc7d773adc1", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:46.004029+00:00", "level": "INFO", "service": "data-service", "request_id": "c29e29f0-1da4-4425-bb40-dbc7d773adc1", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:48.539150+00:00", "level": "INFO", "service": "data-service", "request_id": "ed6836be-0424-49d0-9fbe-089920b116b9", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:48.539378+00:00", "level": "INFO", "service": "data-service", "request_id": "ed6836be-0424-49d0-9fbe-089920b116b9", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:48.758904+00:00", "level": "INFO", "service": "data-service", "request_id": "ed6836be-0424-49d0-9fbe-089920b116b9", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:48.759182+00:00", "level": "INFO", "service": "data-service", "request_id": "ed6836be-0424-49d0-9fbe-089920b116b9", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:52.854337+00:00", "level": "INFO", "service": "data-service", "request_id": "db3f33e6-77cf-45ee-8dff-cc0c3a3a84e6", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:52.854544+00:00", "level": "INFO", "service": "data-service", "request_id": "db3f33e6-77cf-45ee-8dff-cc0c3a3a84e6", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:53.038383+00:00", "level": "INFO", "service": "data-service", "request_id": "db3f33e6-77cf-45ee-8dff-cc0c3a3a84e6", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:53.039774+00:00", "level": "INFO", "service": "data-service", "request_id": "db3f33e6-77cf-45ee-8dff-cc0c3a3a84e6", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:55.621080+00:00", "level": "INFO", "service": "data-service", "request_id": "83d868b5-1639-406a-b269-43bff2bd93bf", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:55.622001+00:00", "level": "INFO", "service": "data-service", "request_id": "83d868b5-1639-406a-b269-43bff2bd93bf", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:56.065002+00:00", "level": "INFO", "service": "data-service", "request_id": "83d868b5-1639-406a-b269-43bff2bd93bf", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:56.065803+00:00", "level": "INFO", "service": "data-service", "request_id": "83d868b5-1639-406a-b269-43bff2bd93bf", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:16:58.634781+00:00", "level": "INFO", "service": "data-service", "request_id": "d7b3f717-08ef-4f8e-ad4c-d0622cfa5a6b", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:16:58.635035+00:00", "level": "INFO", "service": "data-service", "request_id": "d7b3f717-08ef-4f8e-ad4c-d0622cfa5a6b", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:16:59.069184+00:00", "level": "INFO", "service": "data-service", "request_id": "d7b3f717-08ef-4f8e-ad4c-d0622cfa5a6b", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:16:59.069413+00:00", "level": "INFO", "service": "data-service", "request_id": "d7b3f717-08ef-4f8e-ad4c-d0622cfa5a6b", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:22.140425+00:00", "level": "INFO", "service": "data-service", "request_id": "436534f4-5b8f-4947-886b-3696a74760c3", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:22.141184+00:00", "level": "INFO", "service": "data-service", "request_id": "436534f4-5b8f-4947-886b-3696a74760c3", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:22.589969+00:00", "level": "INFO", "service": "data-service", "request_id": "436534f4-5b8f-4947-886b-3696a74760c3", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:22.590299+00:00", "level": "INFO", "service": "data-service", "request_id": "436534f4-5b8f-4947-886b-3696a74760c3", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:25.158074+00:00", "level": "INFO", "service": "data-service", "request_id": "3953c1b5-38bf-4005-8899-4437a0338f8e", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:25.158450+00:00", "level": "INFO", "service": "data-service", "request_id": "3953c1b5-38bf-4005-8899-4437a0338f8e", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:25.414426+00:00", "level": "INFO", "service": "data-service", "request_id": "3953c1b5-38bf-4005-8899-4437a0338f8e", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:25.415218+00:00", "level": "INFO", "service": "data-service", "request_id": "3953c1b5-38bf-4005-8899-4437a0338f8e", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:28.002705+00:00", "level": "INFO", "service": "data-service", "request_id": "662b3b24-3d60-47d6-991a-f7648590f0b6", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:28.002950+00:00", "level": "INFO", "service": "data-service", "request_id": "662b3b24-3d60-47d6-991a-f7648590f0b6", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:28.403637+00:00", "level": "INFO", "service": "data-service", "request_id": "662b3b24-3d60-47d6-991a-f7648590f0b6", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:28.403873+00:00", "level": "INFO", "service": "data-service", "request_id": "662b3b24-3d60-47d6-991a-f7648590f0b6", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:30.964033+00:00", "level": "INFO", "service": "data-service", "request_id": "00a3c57a-62d5-47d7-af72-3dc116446575", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:30.964274+00:00", "level": "INFO", "service": "data-service", "request_id": "00a3c57a-62d5-47d7-af72-3dc116446575", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:31.137021+00:00", "level": "INFO", "service": "data-service", "request_id": "00a3c57a-62d5-47d7-af72-3dc116446575", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:31.137303+00:00", "level": "INFO", "service": "data-service", "request_id": "00a3c57a-62d5-47d7-af72-3dc116446575", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:33.689181+00:00", "level": "INFO", "service": "data-service", "request_id": "d168be7f-c978-45d7-b647-acb9a2d77faf", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:33.689589+00:00", "level": "INFO", "service": "data-service", "request_id": "d168be7f-c978-45d7-b647-acb9a2d77faf", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:33.802484+00:00", "level": "INFO", "service": "data-service", "request_id": "d168be7f-c978-45d7-b647-acb9a2d77faf", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:33.802776+00:00", "level": "INFO", "service": "data-service", "request_id": "d168be7f-c978-45d7-b647-acb9a2d77faf", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:36.368900+00:00", "level": "INFO", "service": "data-service", "request_id": "a6571fcc-34ab-4f00-ad41-304ef47cd56f", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:36.369129+00:00", "level": "INFO", "service": "data-service", "request_id": "a6571fcc-34ab-4f00-ad41-304ef47cd56f", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:36.476149+00:00", "level": "INFO", "service": "data-service", "request_id": "a6571fcc-34ab-4f00-ad41-304ef47cd56f", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:36.476403+00:00", "level": "INFO", "service": "data-service", "request_id": "a6571fcc-34ab-4f00-ad41-304ef47cd56f", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:39.035197+00:00", "level": "INFO", "service": "data-service", "request_id": "9f00c9c4-5eb9-4d06-8248-6ebd2497cba7", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:39.035499+00:00", "level": "INFO", "service": "data-service", "request_id": "9f00c9c4-5eb9-4d06-8248-6ebd2497cba7", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:39.379303+00:00", "level": "INFO", "service": "data-service", "request_id": "9f00c9c4-5eb9-4d06-8248-6ebd2497cba7", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:39.380035+00:00", "level": "INFO", "service": "data-service", "request_id": "9f00c9c4-5eb9-4d06-8248-6ebd2497cba7", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:41.942556+00:00", "level": "INFO", "service": "data-service", "request_id": "1e610452-f796-42a3-9d09-09f6710003f3", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:41.942783+00:00", "level": "INFO", "service": "data-service", "request_id": "1e610452-f796-42a3-9d09-09f6710003f3", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:42.226613+00:00", "level": "INFO", "service": "data-service", "request_id": "1e610452-f796-42a3-9d09-09f6710003f3", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:42.226872+00:00", "level": "INFO", "service": "data-service", "request_id": "1e610452-f796-42a3-9d09-09f6710003f3", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:44.788667+00:00", "level": "INFO", "service": "data-service", "request_id": "29594c09-b6bf-49cc-9da4-44ed00974c5e", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:44.788968+00:00", "level": "INFO", "service": "data-service", "request_id": "29594c09-b6bf-49cc-9da4-44ed00974c5e", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:45.128139+00:00", "level": "INFO", "service": "data-service", "request_id": "29594c09-b6bf-49cc-9da4-44ed00974c5e", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:45.128470+00:00", "level": "INFO", "service": "data-service", "request_id": "29594c09-b6bf-49cc-9da4-44ed00974c5e", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:47.700205+00:00", "level": "INFO", "service": "data-service", "request_id": "f4c56243-d0d5-4be9-8a4e-62dfad8e9da7", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:47.700493+00:00", "level": "INFO", "service": "data-service", "request_id": "f4c56243-d0d5-4be9-8a4e-62dfad8e9da7", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:48.005973+00:00", "level": "INFO", "service": "data-service", "request_id": "f4c56243-d0d5-4be9-8a4e-62dfad8e9da7", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:48.006317+00:00", "level": "INFO", "service": "data-service", "request_id": "f4c56243-d0d5-4be9-8a4e-62dfad8e9da7", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:50.571991+00:00", "level": "INFO", "service": "data-service", "request_id": "d443e1f1-2f32-479c-8d7d-d4bc96e9ea02", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:50.572211+00:00", "level": "INFO", "service": "data-service", "request_id": "d443e1f1-2f32-479c-8d7d-d4bc96e9ea02", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:50.764992+00:00", "level": "INFO", "service": "data-service", "request_id": "d443e1f1-2f32-479c-8d7d-d4bc96e9ea02", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:50.765219+00:00", "level": "INFO", "service": "data-service", "request_id": "d443e1f1-2f32-479c-8d7d-d4bc96e9ea02", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:53.348756+00:00", "level": "INFO", "service": "data-service", "request_id": "e2f3c684-162d-48bc-8930-8c79553f727f", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:53.349340+00:00", "level": "INFO", "service": "data-service", "request_id": "e2f3c684-162d-48bc-8930-8c79553f727f", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:53.639030+00:00", "level": "INFO", "service": "data-service", "request_id": "e2f3c684-162d-48bc-8930-8c79553f727f", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:53.639298+00:00", "level": "INFO", "service": "data-service", "request_id": "e2f3c684-162d-48bc-8930-8c79553f727f", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:34:56.201099+00:00", "level": "INFO", "service": "data-service", "request_id": "79a8cf1f-a8f8-41b7-acb6-518d5a3a5405", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:34:56.201322+00:00", "level": "INFO", "service": "data-service", "request_id": "79a8cf1f-a8f8-41b7-acb6-518d5a3a5405", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:34:56.303387+00:00", "level": "INFO", "service": "data-service", "request_id": "79a8cf1f-a8f8-41b7-acb6-518d5a3a5405", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:34:56.303620+00:00", "level": "INFO", "service": "data-service", "request_id": "79a8cf1f-a8f8-41b7-acb6-518d5a3a5405", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:01.985879+00:00", "level": "INFO", "service": "data-service", "request_id": "3867e28f-2cb8-4424-9189-79770f8fe0cc", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:01.986127+00:00", "level": "INFO", "service": "data-service", "request_id": "3867e28f-2cb8-4424-9189-79770f8fe0cc", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:02.122585+00:00", "level": "INFO", "service": "data-service", "request_id": "3867e28f-2cb8-4424-9189-79770f8fe0cc", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:02.122936+00:00", "level": "INFO", "service": "data-service", "request_id": "3867e28f-2cb8-4424-9189-79770f8fe0cc", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:04.702178+00:00", "level": "INFO", "service": "data-service", "request_id": "b189eb74-f1a8-4b84-8bd5-f108734a1977", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:04.702430+00:00", "level": "INFO", "service": "data-service", "request_id": "b189eb74-f1a8-4b84-8bd5-f108734a1977", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:05.179260+00:00", "level": "INFO", "service": "data-service", "request_id": "b189eb74-f1a8-4b84-8bd5-f108734a1977", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:05.179498+00:00", "level": "INFO", "service": "data-service", "request_id": "b189eb74-f1a8-4b84-8bd5-f108734a1977", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:07.736242+00:00", "level": "INFO", "service": "data-service", "request_id": "499b1626-2985-4371-afcf-79b11d89a1f6", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:07.736601+00:00", "level": "INFO", "service": "data-service", "request_id": "499b1626-2985-4371-afcf-79b11d89a1f6", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:08.021735+00:00", "level": "INFO", "service": "data-service", "request_id": "499b1626-2985-4371-afcf-79b11d89a1f6", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:08.021969+00:00", "level": "INFO", "service": "data-service", "request_id": "499b1626-2985-4371-afcf-79b11d89a1f6", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:10.592279+00:00", "level": "INFO", "service": "data-service", "request_id": "99d91d3a-b311-4e8a-946d-e617ca011c01", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:10.592468+00:00", "level": "INFO", "service": "data-service", "request_id": "99d91d3a-b311-4e8a-946d-e617ca011c01", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:10.829142+00:00", "level": "INFO", "service": "data-service", "request_id": "99d91d3a-b311-4e8a-946d-e617ca011c01", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:10.829680+00:00", "level": "INFO", "service": "data-service", "request_id": "99d91d3a-b311-4e8a-946d-e617ca011c01", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:13.395240+00:00", "level": "INFO", "service": "data-service", "request_id": "52bc40b2-b4d5-4751-9bde-cbb26c94efff", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:13.395490+00:00", "level": "INFO", "service": "data-service", "request_id": "52bc40b2-b4d5-4751-9bde-cbb26c94efff", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:13.725563+00:00", "level": "INFO", "service": "data-service", "request_id": "52bc40b2-b4d5-4751-9bde-cbb26c94efff", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:13.725859+00:00", "level": "INFO", "service": "data-service", "request_id": "52bc40b2-b4d5-4751-9bde-cbb26c94efff", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:16.299679+00:00", "level": "INFO", "service": "data-service", "request_id": "73e6d8b8-bdbe-4804-a2cb-58b616e616b8", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:16.299969+00:00", "level": "INFO", "service": "data-service", "request_id": "73e6d8b8-bdbe-4804-a2cb-58b616e616b8", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:16.613778+00:00", "level": "INFO", "service": "data-service", "request_id": "73e6d8b8-bdbe-4804-a2cb-58b616e616b8", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:16.614013+00:00", "level": "INFO", "service": "data-service", "request_id": "73e6d8b8-bdbe-4804-a2cb-58b616e616b8", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:19.182269+00:00", "level": "INFO", "service": "data-service", "request_id": "60cf827f-50b2-4ecb-8048-ba74a9be67a4", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:19.182607+00:00", "level": "INFO", "service": "data-service", "request_id": "60cf827f-50b2-4ecb-8048-ba74a9be67a4", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:19.446122+00:00", "level": "INFO", "service": "data-service", "request_id": "60cf827f-50b2-4ecb-8048-ba74a9be67a4", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:19.446369+00:00", "level": "INFO", "service": "data-service", "request_id": "60cf827f-50b2-4ecb-8048-ba74a9be67a4", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:21.997919+00:00", "level": "INFO", "service": "data-service", "request_id": "e5b1b6f1-2aea-498b-81d2-5eb47c6e34ee", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:21.998230+00:00", "level": "INFO", "service": "data-service", "request_id": "e5b1b6f1-2aea-498b-81d2-5eb47c6e34ee", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:22.114499+00:00", "level": "INFO", "service": "data-service", "request_id": "e5b1b6f1-2aea-498b-81d2-5eb47c6e34ee", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:22.114784+00:00", "level": "INFO", "service": "data-service", "request_id": "e5b1b6f1-2aea-498b-81d2-5eb47c6e34ee", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:24.701028+00:00", "level": "INFO", "service": "data-service", "request_id": "b9d44f44-abf8-4133-b5c0-c4d6c3423f94", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:24.701249+00:00", "level": "INFO", "service": "data-service", "request_id": "b9d44f44-abf8-4133-b5c0-c4d6c3423f94", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:25.082120+00:00", "level": "INFO", "service": "data-service", "request_id": "b9d44f44-abf8-4133-b5c0-c4d6c3423f94", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:25.082334+00:00", "level": "INFO", "service": "data-service", "request_id": "b9d44f44-abf8-4133-b5c0-c4d6c3423f94", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:27.651357+00:00", "level": "INFO", "service": "data-service", "request_id": "7e235655-3802-4eaa-a118-155c5b278e63", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:27.651686+00:00", "level": "INFO", "service": "data-service", "request_id": "7e235655-3802-4eaa-a118-155c5b278e63", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:27.912744+00:00", "level": "INFO", "service": "data-service", "request_id": "7e235655-3802-4eaa-a118-155c5b278e63", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:27.913049+00:00", "level": "INFO", "service": "data-service", "request_id": "7e235655-3802-4eaa-a118-155c5b278e63", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:30.476454+00:00", "level": "INFO", "service": "data-service", "request_id": "412c42b2-c574-4839-9cda-233c6e4116c5", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:30.476663+00:00", "level": "INFO", "service": "data-service", "request_id": "412c42b2-c574-4839-9cda-233c6e4116c5", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:30.955189+00:00", "level": "INFO", "service": "data-service", "request_id": "412c42b2-c574-4839-9cda-233c6e4116c5", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:30.955450+00:00", "level": "INFO", "service": "data-service", "request_id": "412c42b2-c574-4839-9cda-233c6e4116c5", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:33.517378+00:00", "level": "INFO", "service": "data-service", "request_id": "b83ce992-842d-4a04-aa7a-f5929e48f721", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:33.517599+00:00", "level": "INFO", "service": "data-service", "request_id": "b83ce992-842d-4a04-aa7a-f5929e48f721", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:33.897050+00:00", "level": "INFO", "service": "data-service", "request_id": "b83ce992-842d-4a04-aa7a-f5929e48f721", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:33.897398+00:00", "level": "INFO", "service": "data-service", "request_id": "b83ce992-842d-4a04-aa7a-f5929e48f721", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:36.464238+00:00", "level": "INFO", "service": "data-service", "request_id": "6e790cfa-315a-4b92-a95c-2518e5e4718b", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:36.464547+00:00", "level": "INFO", "service": "data-service", "request_id": "6e790cfa-315a-4b92-a95c-2518e5e4718b", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:36.636422+00:00", "level": "INFO", "service": "data-service", "request_id": "6e790cfa-315a-4b92-a95c-2518e5e4718b", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:36.636645+00:00", "level": "INFO", "service": "data-service", "request_id": "6e790cfa-315a-4b92-a95c-2518e5e4718b", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:39.195641+00:00", "level": "INFO", "service": "data-service", "request_id": "83da2026-7c87-467b-a5d9-7e20aa684ff9", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:39.196060+00:00", "level": "INFO", "service": "data-service", "request_id": "83da2026-7c87-467b-a5d9-7e20aa684ff9", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:39.378189+00:00", "level": "INFO", "service": "data-service", "request_id": "83da2026-7c87-467b-a5d9-7e20aa684ff9", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:39.378413+00:00", "level": "INFO", "service": "data-service", "request_id": "83da2026-7c87-467b-a5d9-7e20aa684ff9", "message": "Data retrieved successfully"}
+{"timestamp": "2026-06-19T04:35:41.968470+00:00", "level": "INFO", "service": "data-service", "request_id": "e024e291-7908-424f-bd04-317f42609ced", "message": "Data request received"}
+{"timestamp": "2026-06-19T04:35:41.968687+00:00", "level": "INFO", "service": "data-service", "request_id": "e024e291-7908-424f-bd04-317f42609ced", "message": "Starting simulated database query"}
+{"timestamp": "2026-06-19T04:35:42.457200+00:00", "level": "INFO", "service": "data-service", "request_id": "e024e291-7908-424f-bd04-317f42609ced", "message": "Finished simulated database query"}
+{"timestamp": "2026-06-19T04:35:42.457557+00:00", "level": "INFO", "service": "data-service", "request_id": "e024e291-7908-424f-bd04-317f42609ced", "message": "Data retrieved successfully"}

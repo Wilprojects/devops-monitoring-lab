@@ -1,0 +1,176 @@
+groups:
+  # Grupo 1: Alertas de Infraestructura
+  - name: infrastructure_alerts
+    interval: 30s
+    rules:
+      # Alerta 1: Alto uso de CPU
+      - alert: HighCPUUsage
+        expr: |
+          100 - (avg by(instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 80
+        for: 2m
+        labels:
+          severity: warning
+          component: cpu
+          team: infrastructure
+        annotations:
+          summary: "CPU alto en instancia {{ $labels.instance }}"
+          description: "El uso de CPU está en {{ $value | humanize }}% durante más de 2 minutos."
+          dashboard: "http://localhost:3000/d/node-exporter"
+
+      # Alerta 2: CPU crítico
+      - alert: CriticalCPUUsage
+        expr: |
+          100 - (avg by(instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 95
+        for: 1m
+        labels:
+          severity: critical
+          component: cpu
+          team: infrastructure
+        annotations:
+          summary: "🔥 CPU CRÍTICO en {{ $labels.instance }}"
+          description: "CPU en {{ $value | humanize }}%. ¡Acción inmediata requerida!"
+
+      # Alerta 3: Alto uso de memoria
+      - alert: HighMemoryUsage
+        expr: |
+          (1 - (node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes)) * 100 > 85
+        for: 5m
+        labels:
+          severity: warning
+          component: memory
+        annotations:
+          summary: "Memoria alta en {{ $labels.instance }}"
+          description: "Uso de memoria en {{ $value | humanize }}%"
+
+      # Alerta 4: Espacio en disco bajo
+      - alert: DiskSpaceLow
+        expr: |
+          (node_filesystem_avail_bytes{fstype!~"tmpfs|fuse.lxcfs|squashfs|vfat"} 
+           / node_filesystem_size_bytes) * 100 < 20
+        for: 10m
+        labels:
+          severity: warning
+          component: disk
+        annotations:
+          summary: "Espacio en disco bajo en {{ $labels.instance }}"
+          description: "Partición {{ $labels.mountpoint }} tiene solo {{ $value | humanize }}% libre"
+
+      # Alerta 5: Espacio en disco crítico
+      - alert: DiskSpaceCritical
+        expr: |
+          (node_filesystem_avail_bytes{fstype!~"tmpfs|fuse.lxcfs|squashfs|vfat"} 
+           / node_filesystem_size_bytes) * 100 < 10
+        for: 5m
+        labels:
+          severity: critical
+          component: disk
+        annotations:
+          summary: "🔥 DISCO CRÍTICO en {{ $labels.instance }}"
+          description: "Partición {{ $labels.mountpoint }} en {{ $value | humanize }}% libre"
+
+  # Grupo 2: Alertas de Disponibilidad
+  - name: availability_alerts
+    interval: 30s
+    rules:
+      # Alerta 6: Target caído
+      - alert: TargetDown
+        expr: up == 0
+        for: 1m
+        labels:
+          severity: critical
+          component: availability
+        annotations:
+          summary: "Target {{ $labels.job }}/{{ $labels.instance }} está DOWN"
+          description: "El target no responde al scraping desde hace más de 1 minuto"
+
+      # Alerta 7: Prometheus scrape lento
+      - alert: PrometheusScrapeSlow
+        expr: prometheus_target_interval_length_seconds{quantile="0.9"} > 60
+        for: 5m
+        labels:
+          severity: warning
+          component: prometheus
+        annotations:
+          summary: "Scraping lento en Prometheus"
+          description: "El scraping está tardando más de 60s (actual: {{ $value }}s)"
+
+  # Grupo 3: Alertas de Microservicios
+  - name: microservices_alerts
+    rules:
+      # Alerta 8: High error rate
+      - alert: HighErrorRate
+        expr: |
+          (
+            sum(rate(gateway_requests_total{status="500"}[5m]))
+            /
+            sum(rate(gateway_requests_total[5m]))
+          ) * 100 > 1
+        for: 5m
+        labels:
+          severity: critical
+          service: api-gateway
+        annotations:
+          summary: "High error rate detected"
+          description: "API Gateway error rate is above 1% for more than 5 minutes."
+
+      # Alerta 9: High latency
+      - alert: HighLatency
+        expr: |
+          histogram_quantile(
+            0.95,
+            sum by (le) (
+              rate(gateway_request_duration_seconds_bucket[5m])
+            )
+          ) > 0.5
+        for: 5m
+        labels:
+          severity: warning
+          service: api-gateway
+        annotations:
+          summary: "High latency detected"
+          description: "API Gateway p95 latency is above 500ms for more than 5 minutes."
+
+      # Alerta 10: Service down
+      - alert: ServiceDown
+        expr: |
+          up{job=~"api-gateway|auth-service|data-service"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Service is down"
+          description: "The service {{ $labels.job }} is down for more than 1 minute."
+
+      # Alerta 11: Low throughput
+      - alert: LowThroughput
+        expr: |
+          sum(rate(gateway_requests_total[1m])) * 60 < 10
+        for: 2m
+        labels:
+          severity: warning
+          service: api-gateway
+        annotations:
+          summary: "Low throughput detected"
+          description: "API Gateway throughput is below 10 requests per minute."
+
+      # Alerta 12: High CPU usage
+      - alert: HighCPUUsage
+        expr: |
+          rate(process_cpu_seconds_total{job=~"api-gateway|auth-service|data-service"}[5m]) * 100 > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High CPU usage detected"
+          description: "Service {{ $labels.job }} CPU usage is above the configured threshold."
+
+      # Alerta 13: High memory usage
+      - alert: HighMemoryUsage
+        expr: |
+          process_resident_memory_bytes{job=~"api-gateway|auth-service|data-service"} > 200000000
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High memory usage detected"
+          description: "Service {{ $labels.job }} memory usage is above 200MB."

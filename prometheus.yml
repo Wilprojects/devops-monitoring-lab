@@ -1,0 +1,61 @@
+# Configuración Global
+global:
+  scrape_interval: 15s       # Frecuencia de scraping (default)
+  evaluation_interval: 15s   # Frecuencia de evaluación de reglas
+  scrape_timeout: 10s        # Timeout para scraping
+
+  # Labels externos (aparecen en todas las métricas)
+  external_labels:
+    monitor: 'prometheus-lab'
+    environment: 'development'
+
+# Configuración de AlertManager
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets:
+            - alertmanager:9093
+
+# Archivos de reglas
+rule_files:
+  - "alert-rules.yml"
+
+# Configuración de Scraping
+scrape_configs:
+  # Job 1: Prometheus se monitorea a sí mismo
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+        labels:
+          instance: 'prometheus-server'
+          team: 'infrastructure'
+
+  # Job 2: Node Exporter (métricas de sistema)
+  - job_name: 'node_exporter'
+    static_configs:
+      - targets: ['node_exporter:9100']
+        labels:
+          instance: 'lab-node'
+          role: 'monitoring-target'
+
+  # Job 3: AlertManager
+  - job_name: 'alertmanager'
+    static_configs:
+      - targets: ['alertmanager:9093']
+        labels:
+          instance: 'alertmanager-server'
+
+  # Job 4: API Gateway
+  - job_name: 'api-gateway'
+    static_configs:
+      - targets: ['host.docker.internal:5000']
+
+  # Job 5: Auth Service
+  - job_name: 'auth-service'
+    static_configs:
+      - targets: ['host.docker.internal:5001']
+
+  
+  - job_name: 'data-service'
+    static_configs:
+      - targets: ['host.docker.internal:5002']
